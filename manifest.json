@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "zx-chrome",
+  "author": "maicFir",
+  "description": "zx-chrome-plug",
+  "action": {
+      "default_title": "zx-chrome",
+      "default_popup": "index.html#/popup",
+      "default_icon": "images/logo.png"
+  },
+  "icons": {
+      "16": "images/logo.png",
+      "32": "images/logo.png",
+      "48": "images/logo.png"
+  },
+  "content_scripts": [
+      {
+          "js": [
+              "scripts/content.js"
+          ],
+          "matches": [
+              "<all_urls>"
+          ]
+      }
+  ],
+  "chrome_url_overrides": {
+      "newtab": "index.html"
+  },
+  "host_permissions": [
+      "<all_urls>"
+  ],
+  "default_locale": "zh_CN"
+}

@@ -1,0 +1,23 @@
+.flex{
+    display: flex;
+    justify-content: space-around;
+    /*text-align: center;*/
+}
+.left,.right{
+    width: 30%;
+    background: #fafafa;
+    height: auto;
+    padding: 10px;
+    border-radius: 3px;
+}
+.left >p{
+    font-weight: 600;
+    font-size: 16px;
+}
+.right >p{
+    font-weight: 600;
+    font-size: 16px;
+}
+.pd20{
+   padding: 20px 0;
+}

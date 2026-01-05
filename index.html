@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <!--头部信息-->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>欢迎光临～</title>
+    <!-- zui -->
+    <link rel="shortcut icon" type="image/x-icon" href="./images/logo.png" />
+    <link rel="stylesheet" href="./css/zui.min.css" />
+    <link href="./css/font-awesome.min.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="./css/common.css" />
+    <link rel="stylesheet" type="text/css" href="./css/main-style.css" />
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
+  </head>
+
+  <body data-page-name="web">
+    <!--<script type="module"  src="/js/lib/require.js"></script>-->
+    <script src="js/lib/md5.js"></script>
+    <script type="text/javascript" src="/js/lib/jquery.min.js"></script>
+    <script type="text/javascript" src="/js/lib/axios-0.17.1.min.js"></script>
+    <script type="text/javascript" src="/js/lib/es6-promise.auto.min.js"></script>
+    <script type="text/javascript" src="/js/lib/Sortable.min.js"></script>
+    <script type="text/javascript" src="/js/update.js"></script>
+    <!--头部导航条-->
+
+    <header id="fenzhi-nav">
+      <div class="main">
+        <div class="logo">
+          <a href="/index.html">
+            <img src="/images/pc-5.png" />
+          </a>
+        </div>
+      </div>
+    </header>
+    <div id="content">
+      <div class="left-bar">
+        <div class="menu" id="menu">
+          <ul class="scrollcontent" id="scrollcontent">
+            <!-- 菜单项将通过 renderScrollContent.js 动态生成 -->
+          </ul>
+        </div>
+        <div class="menu-about">
+          <span>Powered by <a href="/index.html">摘星AI</a></span>
+        </div>
+      </div>
+      <!--内容-->
+      <div class="duty-main">
+        <div class="container content-box">
+          <section class="sousuo">
+            <div class="search">
+              <div class="search-box">
+                <span class="search-icon" style="background-image: url('./images/baidu.webp')"></span>
+                <input type="text" id="txt" class="search-input" placeholder="请输入关键字，按回车 / Enter 搜索" />
+                <button class="search-btn" id="search-btn"><i class="fa fa-search"></i></button>
+              </div>
+            </div>
+          </section>
+          <div id="content-box"></div>
+        </div>
+        <div id="top" class="hidden-xs hidden-sm">
+          <ul>
+            <li class="top-item">
+              <a href="javascript:;" data-tooltip="返 回顶 部" style="display: none" id="get-top"
+                ><i class="fa fa-chevron-up"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+        <!-- <div class="xcx_Qrcode">
+            <div class="txt">小程序码</div>
+            <img src="./images/qr_code.jpg" class="qrcode_img" alt="">
+        </div> -->
+      </div>
+    </div>
+    <script src="./js/mock.js"></script>
+    <script src="./js/renderMenu.js"></script>
+    <script src="./js/renderScrollContent.js"></script>
+    <script src="./js/index.js"></script>
+    <script src="./js/event.js"></script>
+    <script src="/js/lib/canvas-nest.js"></script>
+  </body>
+</html>

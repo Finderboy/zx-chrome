@@ -1,0 +1,324 @@
+div.ss-auth {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 14px !important;
+  color: #666 !important;
+  position: absolute !important;
+  width: 330px !important;
+  height: auto !important;
+  left: 45% !important;
+  top: 60px !important;
+  background: #FFF !important;
+}
+
+div.ss-auth .btn {
+  padding: 10px 20px !important;
+  background: #F4F4F2 !important;
+}
+
+div.ss-auth .btn_red {
+  background: #ED6347 !important;
+  color: #FFF !important;
+}
+
+div.ss-auth .btn:hover {
+  /*background: #E4E4E2 !important;*/
+}
+
+div.ss-auth .btn_red:hover {
+  background: #C12B05 !important;
+}
+
+div.ss-auth a.btn {
+  color: #666 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+}
+
+div.ss-auth a.btn_red {
+  color: #FFF !important;
+}
+
+div.ss-auth .one_half {
+  width: 50% !important;
+  display: block !important;
+  float: left !important;
+}
+
+div.ss-auth .one_half.last {
+  width: 45% !important;
+  margin-left: 5% !important;
+}
+
+div.ss-auth .popupHeader {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 16px !important;
+}
+
+div.ss-auth .popupHeader {
+  background: #F4F4F2 !important;
+  position: relative !important;
+  padding: 10px 20px !important;
+  border-bottom: 1px solid #DDD !important;
+  font-weight: bold !important;
+}
+
+div.ss-auth .popupHeader .modal_close {
+  background: url(images/times.png) no-repeat left center !important;
+  position: absolute !important;
+  right: 0 !important;
+  top: 10px !important;
+  padding: 10px 15px !important;
+  cursor: pointer !important;
+  color: #aaa !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 16px !important;
+}
+
+div.ss-auth .popupBody {
+  padding: 20px !important;
+}
+
+div.ss-auth .social_login .social_box {
+  display: block !important;
+  clear: both !important;
+  padding: 10px !important;
+  margin-bottom: 10px !important;
+  background: #F4F4F2 !important;
+  overflow: hidden !important;
+}
+
+div.ss-auth .social_login .icon {
+  display: block !important;
+  width: 10px !important;
+  padding-right: 10px !important;
+  padding-left: 5px !important;
+  margin-right: 5px !important;
+  margin-left: 5px !important;
+  height: 30px !important;
+  float: left !important;
+  color: #FFF !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 16px !important;
+  text-align: center !important;
+}
+
+div.ss-auth .social_login .weibo {
+  background: url(images/login_weibo.png) no-repeat left center !important;
+}
+
+div.ss-auth .social_login .weixin {
+  background: url(images/login_weixin.png) no-repeat left center !important;
+}
+
+div.ss-auth .social_login .qq {
+  background: url(images/login_qq.png) no-repeat left center !important;
+}
+
+div.ss-auth .social_login .icon_title {
+  display: block !important;
+  padding: 5px 0 !important;
+  text-decoration: none !important;
+  float: left !important;
+  font-weight: bold !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 16px !important;
+  color: #777 !important;
+}
+
+div.ss-auth .social_login .social_box:hover {
+  background: #E4E4E2 !important;
+}
+
+div.ss-auth .centeredText {
+  text-align: center !important;
+  margin: 20px 0 !important;
+  clear: both !important;
+  overflow: hidden !important;
+}
+
+div.ss-auth .successText {
+  text-align: center !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 1.17em !important;
+  color: #4CAF50 !important;
+  margin: 15px 0 25px !important;
+  clear: both !important;
+  overflow: hidden !important;
+}
+
+div.ss-auth .errorText {
+  text-align: center !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 1.17em !important;
+  color: #ED6347 !important;
+  margin: 0 0 15px !important;
+  clear: both !important;
+  overflow: hidden !important;
+}
+
+div.ss-auth .action_btns {
+  clear: both !important;
+  overflow: hidden !important;
+}
+
+div.ss-auth .action_btns a {
+  display: block !important;
+}
+
+div.ss-auth .forgot_password {
+  display: block !important;
+  margin: 20px 0 10px !important;
+  clear: both !important;
+  overflow: hidden !important;
+  text-decoration: none !important;
+  color: #ED6347 !important;
+}
+
+div.ss-auth label {
+  display: block !important;
+  margin-bottom: 5px !important;
+}
+
+div.ss-auth input[type="text"],
+div.ss-auth input[type="email"],
+div.ss-auth input[type="password"] {
+  display: block !important;
+  width: 90% !important;
+  padding: 10px !important;
+  border: 1px solid #DDD !important;
+  color: #666 !important;
+}
+
+div.ss-auth input[type="checkbox"] {
+  float: left !important;
+  margin-right: 5px !important;
+}
+
+div.ss-auth input[type="checkbox"]+label {
+  float: left !important;
+}
+
+div.ss-auth .checkbox {
+  margin-bottom: 10px !important;
+  clear: both !important;
+  overflow: hidden !important;
+}
+
+div.ss-auth input.is-danger,
+textarea.is-danger {
+  border-color: #ff3860 !important;
+}
+.two-list-box{
+  position: relative;
+}
+
+.duty-card{
+  position: relative;
+}
+.duty-card .del-icon{
+    width: 12px;
+    height: 12px;
+}
+.duty-card .del-icon img{
+    cursor: pointer;
+    position: absolute;
+    right: 0px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+
+
+}
+.duty-card:hover .modalBox{
+  /*display: flex;*/
+  opacity: 1;
+
+}
+.noneOpacity{
+    opacity: 0!important;
+    pointer-events: none;
+}
+.modalBox{
+  display: flex;
+  padding: 20px 0px 20px 14px;
+  position: absolute;
+  left:0;
+  top:0;
+  width: 100%;
+  height: 100%;
+  /*display: flex;*/
+  flex-wrap: wrap;
+  align-items: center;
+  background: rgba(0, 0, 0,.6);
+  transition: all 500ms;
+  opacity: 0;
+}
+.modalBox a{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 20px;
+  background:#ff3860;
+  margin-right: 14px;
+  color: #fff;
+  padding: 3px 5px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.duty-card-add{
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    height: 75px;
+    line-height: 75px;
+    cursor: pointer;
+}
+.add-xz{
+    display: none;
+}
+.showAdd{
+    display: block;
+}
+.xcx_Qrcode{
+    position: fixed;
+    right: 0;
+    top: 50%;
+    width: 75px;
+    height: 35px;
+}
+.xcx_Qrcode .txt{
+    font-size: 16px;
+    display: flex;
+    padding: 5px;
+    background: #4c64fe;
+    color: #fff;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    cursor: pointer;
+}
+
+.xcx_Qrcode .qrcode_img{
+    display: none;
+    position: fixed;
+    top: 47%;
+    width: 150px;
+    height: 150px;
+    right: 100px;
+}
+.xcx_Qrcode:hover .qrcode_img{
+    display: block;
+}
+.logo:hover{
+    animation: bounceOut 2s cubic-bezier(0.4, 0, 1, 1) infinite;
+}
+@keyframes  bounceOut {
+    30% {
+        transform: scale3d(0.6, 0.6, 0.6);
+    }
+    to {
+        opacity: 1;
+        transform: scale3d(1, 1, 1);
+    }
+}
